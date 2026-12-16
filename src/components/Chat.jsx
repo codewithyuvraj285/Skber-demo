@@ -58,7 +58,7 @@ export function ChatThread({ bookingId, role = 'customer', partnerName, partnerS
               {!mine && showAvatar ? <Avatar name={partnerName || 'Conductor'} size={22} /> : !mine ? <span className="w-[22px]" /> : null}
               <div
                 className={cn(
-                  'max-w-[78%] rounded-2xl px-3 py-2 text-[12px] leading-relaxed shadow-sm',
+                  'max-w-[85%] break-words sm:max-w-[78%] rounded-2xl px-3 py-2 text-[12px] leading-relaxed shadow-sm',
                   mine
                     ? 'rounded-br-md bg-brand-600 text-white'
                     : 'rounded-bl-md border border-ink-100 bg-white text-ink-700',
@@ -75,7 +75,7 @@ export function ChatThread({ bookingId, role = 'customer', partnerName, partnerS
         <div ref={bottomRef} />
       </div>
 
-      <div className="border-t border-ink-100 bg-white p-3">
+      <div className="border-t border-ink-100 bg-white p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
         <div className="mb-2 flex gap-1.5 overflow-x-auto">
           {(role === 'customer'
             ? ['Ya estoy en el punto', '¿Dónde estás?', 'Gracias, muy amable']
@@ -102,7 +102,7 @@ export function ChatThread({ bookingId, role = 'customer', partnerName, partnerS
             }}
             rows={compact ? 1 : 2}
             placeholder="Escribe un mensaje…"
-            className="input max-h-28 min-h-[40px] flex-1 resize-none !py-2.5 text-[12px]"
+            className="input max-h-28 min-h-[40px] flex-1 resize-none !py-2.5 !text-[16px] sm:!text-[12px]"
           />
           <button
             onClick={send}
@@ -120,10 +120,8 @@ export function ChatThread({ bookingId, role = 'customer', partnerName, partnerS
 
 export function ChatDrawer({ open, onClose, bookingId, role, partnerName }) {
   return (
-    <Drawer open={open} onClose={onClose} title="Chat del viaje" subtitle="Mensajes simulados entre cliente y conductor" width="max-w-md">
-      <div className="-mx-5 -my-5 h-[calc(100vh-145px)]">
-        <ChatThread bookingId={bookingId} role={role} partnerName={partnerName} onClose={onClose} />
-      </div>
+    <Drawer open={open} onClose={onClose} title="Chat del viaje" subtitle="Mensajes simulados entre cliente y conductor" width="max-w-md" flush>
+      <ChatThread bookingId={bookingId} role={role} partnerName={partnerName} />
     </Drawer>
   )
 }

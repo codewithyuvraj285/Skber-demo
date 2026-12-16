@@ -243,7 +243,7 @@ export function ConfirmModal({
   )
 }
 
-export function Drawer({ open, onClose, title, subtitle, children, footer, width = 'max-w-xl' }) {
+export function Drawer({ open, onClose, title, subtitle, children, footer, width = 'max-w-xl', flush = false }) {
   useEffect(() => {
     if (!open) return undefined
     const onKey = (e) => e.key === 'Escape' && onClose?.()
@@ -261,7 +261,7 @@ export function Drawer({ open, onClose, title, subtitle, children, footer, width
       <div className="absolute inset-0 animate-fade-in bg-navy-950/50 backdrop-blur-[2px]" onClick={onClose} />
       <aside
         className={cn(
-          'absolute inset-y-0 right-0 flex w-full animate-slide-in-right flex-col bg-white shadow-lift',
+          'absolute inset-y-0 right-0 flex h-[100dvh] w-full animate-slide-in-right flex-col bg-white shadow-lift',
           width,
         )}
       >
@@ -272,7 +272,7 @@ export function Drawer({ open, onClose, title, subtitle, children, footer, width
           </div>
           <IconButton icon={X} label="Cerrar" onClick={onClose} />
         </div>
-        <div className="flex-1 overflow-y-auto px-5 py-5">{children}</div>
+        <div className={flush ? 'min-h-0 flex-1 overflow-hidden' : 'flex-1 overflow-y-auto px-5 py-5'}>{children}</div>
         {footer && <div className="border-t border-ink-100 bg-ink-50/60 px-5 py-4">{footer}</div>}
       </aside>
     </div>,
