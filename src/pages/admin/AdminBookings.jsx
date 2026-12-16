@@ -142,8 +142,8 @@ export default function AdminBookings() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-reservas.csv', [
-      ['MOVEGO · Reservas (DEMO)'],
+    downloadCSV('skber-reservas.csv', [
+      ['Skber · Reservas (DEMO)'],
       [],
       ['ID', 'Fecha', 'Cliente', 'Conductor', 'Origen', 'Destino', 'Categoría', 'Estado', 'Importe', 'Pago'],
       ...filtered.map((b) => [
@@ -172,7 +172,7 @@ export default function AdminBookings() {
       render: (b) => (
         <div>
           <p className="font-bold text-ink-900">{b.id}</p>
-          <p className="text-[10px] text-ink-400">{formatDate(b.createdAt)} · {categoryById(b.category).name.replace('MOVEGO ', '')}</p>
+          <p className="text-[10px] text-ink-400">{formatDate(b.createdAt)} · {categoryById(b.category).name.replace('Skber ', '')}</p>
         </div>
       ),
     },
@@ -405,7 +405,7 @@ export default function AdminBookings() {
             <Field label="Método de pago">
               <Select value={form.paymentMethod} onChange={(e) => setForm({ ...form, paymentMethod: e.target.value })}>
                 <option value="card">Tarjeta •••• 4242</option>
-                <option value="wallet">Monedero MOVEGO</option>
+                <option value="wallet">Monedero Skber</option>
                 <option value="cash">Efectivo</option>
                 <option value="bizum">Bizum</option>
               </Select>

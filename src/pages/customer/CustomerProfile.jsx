@@ -325,7 +325,7 @@ export default function CustomerProfile() {
               </div>
 
               <InfoBanner tone="slate">
-                Todos los datos de esta cuenta se almacenan en LocalStorage bajo la clave <code className="font-mono text-[10px]">movego.demo.state.v3</code>.
+                Todos los datos de esta cuenta se almacenan en LocalStorage bajo la clave <code className="font-mono text-[10px]">skber.demo.state.v3</code>.
               </InfoBanner>
 
               <div className="border-t border-ink-100 pt-4">

@@ -128,8 +128,8 @@ export default function AdminPermits() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-permisos.csv', [
-      ['MOVEGO · Permisos legales VTC (DEMO)'],
+    downloadCSV('skber-permisos.csv', [
+      ['Skber · Permisos legales VTC (DEMO)'],
       ['Documento sin validez administrativa.'],
       [],
       ['ID', 'Vehículo', 'Matrícula', 'Conductor', 'Tipo', 'Número', 'Autoridad', 'Desde', 'Hasta', 'Estado'],

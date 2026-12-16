@@ -104,7 +104,7 @@ export default function AdminReports() {
           const items = completed.filter((b) => b.category === id)
           return {
             id,
-            name: categoryById(id).name.replace('MOVEGO ', ''),
+            name: categoryById(id).name.replace('Skber ', ''),
             value: Math.round(items.reduce((s, b) => s + b.fare, 0)),
             count: items.length,
             color: categoryById(id).color,
@@ -160,8 +160,8 @@ export default function AdminReports() {
     .reduce((s, t) => s + t.amount, 0)
 
   const exportReport = () => {
-    downloadCSV(`movego-informe-${range}dias.csv`, [
-      ['MOVEGO · Informe de operación (DEMO)'],
+    downloadCSV(`skber-informe-${range}dias.csv`, [
+      ['Skber · Informe de operación (DEMO)'],
       ['Periodo', RANGES.find((r) => r.id === range)?.label],
       ['Generado', formatDateTime(new Date().toISOString())],
       [],
@@ -191,8 +191,8 @@ export default function AdminReports() {
   }
 
   const exportDrivers = () => {
-    downloadCSV('movego-informe-conductores.csv', [
-      ['MOVEGO · Rendimiento por conductor (DEMO)'],
+    downloadCSV('skber-informe-conductores.csv', [
+      ['Skber · Rendimiento por conductor (DEMO)'],
       ['Periodo', RANGES.find((r) => r.id === range)?.label],
       [],
       ['Conductor', 'ID', 'Viajes', 'Ingresos generados', 'Km', 'Valoración media', 'Estado'],
@@ -212,8 +212,8 @@ export default function AdminReports() {
   }
 
   const exportCustomers = () => {
-    downloadCSV('movego-informe-clientes.csv', [
-      ['MOVEGO · Base de clientes (DEMO)'],
+    downloadCSV('skber-informe-clientes.csv', [
+      ['Skber · Base de clientes (DEMO)'],
       [],
       ['ID', 'Nombre', 'Email', 'Ciudad', 'Alta', 'Viajes', 'Gasto', 'Valoración', 'Estado'],
       ...customers.map((c) => [c.id, c.name, c.email, c.city, formatDate(c.joined), c.trips, c.spend, c.rating, c.status]),
@@ -224,8 +224,8 @@ export default function AdminReports() {
   }
 
   const exportFleet = () => {
-    downloadCSV('movego-informe-flota.csv', [
-      ['MOVEGO · Flota (DEMO)'],
+    downloadCSV('skber-informe-flota.csv', [
+      ['Skber · Flota (DEMO)'],
       [],
       ['ID', 'Matrícula', 'Marca', 'Modelo', 'Categoría', 'Conductor', 'Km', 'Estado'],
       ...vehicles.map((v) => [

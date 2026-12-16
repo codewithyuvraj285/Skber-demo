@@ -35,7 +35,7 @@ export default function CustomerLayout() {
     <div className="min-h-screen bg-[#f6f8fb]">
       <header className="sticky top-0 z-40 border-b border-ink-200/70 bg-white/92 backdrop-blur-lg">
         <div className="mx-auto flex h-[64px] max-w-[1320px] items-center gap-4 px-4 sm:h-[68px] sm:px-6 lg:px-8">
-          <button onClick={() => navigate('/cliente')} aria-label="Inicio MOVEGO">
+          <button onClick={() => navigate('/cliente')} aria-label="Inicio Skber">
             <Brand size={32} />
           </button>
 
@@ -80,7 +80,7 @@ export default function CustomerLayout() {
       </main>
 
       <footer className="mx-auto hidden max-w-[1320px] items-center justify-between gap-4 px-8 pb-8 text-[10.5px] text-ink-400 lg:flex">
-        <p>© 2026 MOVEGO · Experiencia de cliente de demostración. Datos ficticios.</p>
+        <p>© 2026 Skber · Experiencia de cliente de demostración. Datos ficticios.</p>
         <div className="flex items-center gap-4">
           <span>Grabación de viaje simulada</span>
           <span className="h-1 w-1 rounded-full bg-ink-300" />

@@ -19,50 +19,50 @@ const place = (id) => PLACES.find((p) => p.id === id)
 
 const customers = [
   {
-    id: 'c1', name: 'Lucía Fernández', email: 'lucia.fernandez@demo.movego', phone: '+34 612 480 193',
+    id: 'c1', name: 'Lucía Fernández', email: 'lucia.fernandez@demo.skber', phone: '+34 612 480 193',
     city: 'Madrid', joined: daysAgo(214), status: 'active', rating: 4.9, trips: 42, spend: 812.4,
-    birthDate: '1994-03-18', notes: 'Cliente demo principal. Prefiere MOVEGO Comfort y pago con tarjeta.',
+    birthDate: '1994-03-18', notes: 'Cliente demo principal. Prefiere Skber Comfort y pago con tarjeta.',
     address: 'Calle de Fuencarral, 78, Centro', verification: { face: 'approved', identity: 'pending' },
     card: '4242', language: 'es',
   },
   {
-    id: 'c2', name: 'Andrés Molina', email: 'andres.molina@demo.movego', phone: '+34 623 119 804',
+    id: 'c2', name: 'Andrés Molina', email: 'andres.molina@demo.skber', phone: '+34 623 119 804',
     city: 'Madrid', joined: daysAgo(172), status: 'active', rating: 4.8, trips: 31, spend: 604.2,
     birthDate: '1988-11-02', notes: 'Viajero frecuente para trayectos al aeropuerto.', address: 'Calle de Alcalá, 154, Salamanca',
     verification: { face: 'approved', identity: 'approved' }, card: '1881', language: 'es',
   },
   {
-    id: 'c3', name: 'Sofía Ramírez', email: 'sofia.ramirez@demo.movego', phone: '+34 634 762 015',
+    id: 'c3', name: 'Sofía Ramírez', email: 'sofia.ramirez@demo.skber', phone: '+34 634 762 015',
     city: 'Madrid', joined: daysAgo(120), status: 'active', rating: 5.0, trips: 18, spend: 338.7,
     birthDate: '1997-07-24', notes: 'Solicita conductor que hable inglés.', address: 'Calle de Atocha, 63, Centro',
     verification: { face: 'approved', identity: 'pending' }, card: '9074', language: 'es',
   },
   {
-    id: 'c4', name: 'Pablo Herrera', email: 'pablo.herrera@demo.movego', phone: '+34 645 330 927',
+    id: 'c4', name: 'Pablo Herrera', email: 'pablo.herrera@demo.skber', phone: '+34 645 330 927',
     city: 'Madrid', joined: daysAgo(96), status: 'active', rating: 4.7, trips: 12, spend: 221.5,
     birthDate: '1991-01-09', notes: 'Cuenta corporativa — Herrera Legal SLP.', address: 'Paseo de la Castellana, 95, Chamberí',
     verification: { face: 'approved', identity: 'approved' }, card: '3320', language: 'es',
   },
   {
-    id: 'c5', name: 'Elena Sanz', email: 'elena.sanz@demo.movego', phone: '+34 656 481 302',
+    id: 'c5', name: 'Elena Sanz', email: 'elena.sanz@demo.skber', phone: '+34 656 481 302',
     city: 'Madrid', joined: daysAgo(64), status: 'active', rating: 4.9, trips: 9, spend: 164.2,
     birthDate: '1995-09-13', notes: 'Viaja con mascota pequeña (transportín).', address: 'Calle de Ibiza, 32, Retiro',
     verification: { face: 'pending', identity: 'pending' }, card: '7716', language: 'es',
   },
   {
-    id: 'c6', name: 'Miguel Castro', email: 'miguel.castro@demo.movego', phone: '+34 667 092 438',
+    id: 'c6', name: 'Miguel Castro', email: 'miguel.castro@demo.skber', phone: '+34 667 092 438',
     city: 'Madrid', joined: daysAgo(51), status: 'active', rating: 4.6, trips: 7, spend: 149.1,
     birthDate: '1985-05-30', notes: 'Solicita factura mensual.', address: 'Calle de Bravo Murillo, 120, Chamberí',
     verification: { face: 'approved', identity: 'approved' }, card: '5502', language: 'es',
   },
   {
-    id: 'c7', name: 'Laura Iglesias', email: 'laura.iglesias@demo.movego', phone: '+34 678 254 610',
+    id: 'c7', name: 'Laura Iglesias', email: 'laura.iglesias@demo.skber', phone: '+34 678 254 610',
     city: 'Madrid', joined: daysAgo(33), status: 'blocked', rating: 4.2, trips: 4, spend: 86.3,
     birthDate: '1999-12-01', notes: 'Bloqueada temporalmente: impago reiterado. Revisar el 30/12.',
     address: 'Calle de Toledo, 110, Centro', verification: { face: 'rejected', identity: 'pending' }, card: '4108', language: 'es',
   },
   {
-    id: 'c8', name: 'Jorge Benítez', email: 'jorge.benitez@demo.movego', phone: '+34 689 773 125',
+    id: 'c8', name: 'Jorge Benítez', email: 'jorge.benitez@demo.skber', phone: '+34 689 773 125',
     city: 'Madrid', joined: daysAgo(18), status: 'active', rating: 4.8, trips: 3, spend: 48.9,
     birthDate: '1993-04-22', notes: 'Nuevo usuario, alta desde campaña de patrocinio Mahou.', address: 'Calle de Embajadores, 44, Centro',
     verification: { face: 'approved', identity: 'pending' }, card: '6691', language: 'es',
@@ -71,7 +71,7 @@ const customers = [
 
 const drivers = [
   {
-    id: 'd1', name: 'Carlos Mendoza', email: 'carlos.mendoza@demo.movego', phone: '+34 610 552 887',
+    id: 'd1', name: 'Carlos Mendoza', email: 'carlos.mendoza@demo.skber', phone: '+34 610 552 887',
     city: 'Madrid', joined: daysAgo(430), status: 'online', verification: 'approved', rating: 4.92, trips: 1248,
     acceptance: 96, earnings: 28450.6, licenseNumber: 'L-2840194', licenseExpiry: daysAhead(340),
     vehicleId: 'v1', birthDate: '1983-06-11', notes: 'Conductor demo principal. Turno de mañana y tarde.',
@@ -79,14 +79,14 @@ const drivers = [
     faceSnapshot: null, bank: 'ES91 •••• •••• 4021', ratingCount: 1180,
   },
   {
-    id: 'd2', name: 'Marta Ruiz', email: 'marta.ruiz@demo.movego', phone: '+34 620 918 347',
+    id: 'd2', name: 'Marta Ruiz', email: 'marta.ruiz@demo.skber', phone: '+34 620 918 347',
     city: 'Madrid', joined: daysAgo(388), status: 'online', verification: 'approved', rating: 4.98, trips: 1675,
     acceptance: 98, earnings: 34210.2, licenseNumber: 'L-2951420', licenseExpiry: daysAhead(512),
     vehicleId: 'v2', birthDate: '1987-02-27', notes: 'Conductora Premium, flota Tesla.', docs: { face: 'approved', identity: 'approved', license: 'approved', insurance: 'approved', permit: 'approved' },
     faceSnapshot: null, bank: 'ES76 •••• •••• 9187', ratingCount: 1540,
   },
   {
-    id: 'd3', name: 'Javier Ortega', email: 'javier.ortega@demo.movego', phone: '+34 631 420 766',
+    id: 'd3', name: 'Javier Ortega', email: 'javier.ortega@demo.skber', phone: '+34 631 420 766',
     city: 'Madrid', joined: daysAgo(301), status: 'on_trip', verification: 'approved', rating: 4.86, trips: 902,
     acceptance: 93, earnings: 19640.8, licenseNumber: 'L-3104882', licenseExpiry: daysAhead(201),
     vehicleId: 'v3', birthDate: '1979-10-15', notes: 'Especialista en grupos y equipaje voluminoso.',
@@ -94,21 +94,21 @@ const drivers = [
     faceSnapshot: null, bank: 'ES12 •••• •••• 1054', ratingCount: 860,
   },
   {
-    id: 'd4', name: 'Amina El Amrani', email: 'amina.elamrani@demo.movego', phone: '+34 642 807 199',
+    id: 'd4', name: 'Amina El Amrani', email: 'amina.elamrani@demo.skber', phone: '+34 642 807 199',
     city: 'Madrid', joined: daysAgo(246), status: 'online', verification: 'approved', rating: 4.95, trips: 734,
     acceptance: 97, earnings: 15280.4, licenseNumber: 'L-3210551', licenseExpiry: daysAhead(430),
     vehicleId: 'v4', birthDate: '1990-08-03', notes: 'Conductora Lite con excelentes valoraciones.', docs: { face: 'approved', identity: 'approved', license: 'approved', insurance: 'approved', permit: 'approved' },
     faceSnapshot: null, bank: 'ES22 •••• •••• 7731', ratingCount: 710,
   },
   {
-    id: 'd5', name: 'Diego Navarro', email: 'diego.navarro@demo.movego', phone: '+34 653 201 864',
+    id: 'd5', name: 'Diego Navarro', email: 'diego.navarro@demo.skber', phone: '+34 653 201 864',
     city: 'Madrid', joined: daysAgo(188), status: 'offline', verification: 'approved', rating: 4.71, trips: 412,
     acceptance: 85, earnings: 8240.9, licenseNumber: 'L-3301287', licenseExpiry: daysAhead(92),
     vehicleId: 'v5', birthDate: '1986-03-21', notes: 'Turno nocturno los fines de semana.', docs: { face: 'approved', identity: 'approved', license: 'approved', insurance: 'approved', permit: 'approved' },
     faceSnapshot: null, bank: 'ES34 •••• •••• 8820', ratingCount: 402,
   },
   {
-    id: 'd6', name: 'Paula Gómez', email: 'paula.gomez@demo.movego', phone: '+34 664 985 233',
+    id: 'd6', name: 'Paula Gómez', email: 'paula.gomez@demo.skber', phone: '+34 664 985 233',
     city: 'Madrid', joined: daysAgo(12), status: 'offline', verification: 'pending', rating: 0, trips: 0,
     acceptance: 0, earnings: 0, licenseNumber: 'L-3420911', licenseExpiry: daysAhead(650),
     vehicleId: 'v6', birthDate: '1996-09-08', notes: 'Alta pendiente de validar documentación. No puede conectarse.',
@@ -116,7 +116,7 @@ const drivers = [
     faceSnapshot: null, bank: 'ES56 •••• •••• 3312', ratingCount: 0,
   },
   {
-    id: 'd7', name: 'Sergio Vidal', email: 'sergio.vidal@demo.movego', phone: '+34 675 314 902',
+    id: 'd7', name: 'Sergio Vidal', email: 'sergio.vidal@demo.skber', phone: '+34 675 314 902',
     city: 'Madrid', joined: daysAgo(512), status: 'offline', verification: 'approved', rating: 4.88, trips: 1420,
     acceptance: 94, earnings: 31890.1, licenseNumber: 'L-2741980', licenseExpiry: daysAhead(71),
     vehicleId: 'v7', birthDate: '1981-01-30', notes: 'Seguro del BMW próximo a caducar. Renovación solicitada.',
@@ -124,7 +124,7 @@ const drivers = [
     faceSnapshot: null, bank: 'ES60 •••• •••• 5541', ratingCount: 1360,
   },
   {
-    id: 'd8', name: 'Lucía Torres', email: 'lucia.torres@demo.movego', phone: '+34 686 475 118',
+    id: 'd8', name: 'Lucía Torres', email: 'lucia.torres@demo.skber', phone: '+34 686 475 118',
     city: 'Madrid', joined: daysAgo(140), status: 'online', verification: 'approved', rating: 4.94, trips: 611,
     acceptance: 99, earnings: 11460.3, licenseNumber: 'L-3350128', licenseExpiry: daysAhead(280),
     vehicleId: 'v8', birthDate: '1998-06-19', notes: 'Servicio Moto en zona centro y Salamanca.', docs: { face: 'approved', identity: 'approved', license: 'approved', insurance: 'approved', permit: 'approved' },
@@ -516,7 +516,7 @@ const roles = [
 ]
 
 const notifications = [
-  { id: 'n1', type: 'booking', title: 'Nueva reserva recibida', body: 'Andrés Molina ha reservado un MOVEGO XL hacia IFEMA.', at: minutesAgo(6), read: false, href: '/admin/reservas' },
+  { id: 'n1', type: 'booking', title: 'Nueva reserva recibida', body: 'Andrés Molina ha reservado un Skber XL hacia IFEMA.', at: minutesAgo(6), read: false, href: '/admin/reservas' },
   { id: 'n2', type: 'payment', title: 'Pago recibido', body: 'Se ha procesado un pago de 24,80 € para el viaje BK-1058.', at: minutesAgo(28), read: false, href: '/admin/pagos' },
   { id: 'n3', type: 'verification', title: 'Documentación pendiente', body: 'Paula Gómez ha subido 3 documentos para su verificación.', at: hoursAgo(2), read: false, href: '/admin/verificacion' },
   { id: 'n4', type: 'insurance', title: 'Seguro próximo a caducar', body: 'El seguro del vehículo 9062 MNP caduca en 38 días.', at: hoursAgo(5), read: false, href: '/admin/seguros' },
@@ -564,7 +564,7 @@ export function createSeedData() {
     notifications,
     chats,
     settings: {
-      brandName: 'MOVEGO',
+      brandName: 'Skber',
       tagline: 'Movilidad que se mueve contigo',
       locale: 'es',
       currency: 'EUR',
@@ -573,7 +573,7 @@ export function createSeedData() {
       autoAccept: true,
       autoSimulate: true,
       demoSpeed: 1,
-      supportEmail: 'soporte@movego.demo',
+      supportEmail: 'soporte@skber.demo',
       supportPhone: '+34 910 000 000',
       city: 'Madrid',
       bookingFee: 0.9,
@@ -593,7 +593,7 @@ export function createSeedData() {
 }
 
 export const DEMO_ACCOUNTS = {
-  customer: { email: 'lucia.fernandez@demo.movego', password: 'movego2026', label: 'Cliente', name: 'Lucía Fernández' },
-  driver: { email: 'carlos.mendoza@demo.movego', password: 'movego2026', label: 'Conductor', name: 'Carlos Mendoza' },
-  admin: { email: 'admin@movego.demo', password: 'movego2026', label: 'Administrador', name: 'Admin Demo' },
+  customer: { email: 'lucia.fernandez@demo.skber', password: 'skber2026', label: 'Cliente', name: 'Lucía Fernández' },
+  driver: { email: 'carlos.mendoza@demo.skber', password: 'skber2026', label: 'Conductor', name: 'Carlos Mendoza' },
+  admin: { email: 'admin@skber.demo', password: 'skber2026', label: 'Administrador', name: 'Admin Demo' },
 }

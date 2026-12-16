@@ -196,7 +196,7 @@ export default function CustomerTrip() {
     arriving: { title: 'Tu conductor está en camino', text: `Llegará a ${booking.from.name} en aproximadamente ${eta}. Mantente atento al mapa.` },
     arrived: { title: 'Tu conductor ha llegado', text: 'Dirígete al punto de recogida. El conductor te está esperando.' },
     in_progress: { title: 'Viaje en curso', text: `Te quedan ${remainingKm} km y ${remainingMin} min hasta ${booking.to.name}. Sigue la ruta en directo.` },
-    completed: { title: 'Has llegado a tu destino', text: 'Gracias por viajar con MOVEGO. Revisa tu recibo y valora a tu conductor.' },
+    completed: { title: 'Has llegado a tu destino', text: 'Gracias por viajar con Skber. Revisa tu recibo y valora a tu conductor.' },
     cancelled: { title: 'Viaje cancelado', text: booking.cancelReason || 'Este viaje fue cancelado.' },
   }[booking.status]
 
@@ -206,7 +206,7 @@ export default function CustomerTrip() {
   }
 
   const share = async () => {
-    const text = `Estoy en un viaje MOVEGO ${booking.id}: ${booking.from.name} → ${booking.to.name}.`
+    const text = `Estoy en un viaje Skber ${booking.id}: ${booking.from.name} → ${booking.to.name}.`
     try {
       await navigator.clipboard.writeText(`${text} ${window.location.href}`)
       toast('Enlace del viaje copiado al portapapeles.', 'success', 'Compartir viaje')
@@ -226,8 +226,8 @@ export default function CustomerTrip() {
   }
 
   const downloadReceipt = () => {
-    downloadCSV(`movego-recibo-${booking.id}.csv`, [
-      ['MOVEGO · Recibo de viaje (demo)'],
+    downloadCSV(`skber-recibo-${booking.id}.csv`, [
+      ['Skber · Recibo de viaje (demo)'],
       ['Viaje', booking.id],
       ['Fecha', formatDateTime(booking.completedAt || booking.createdAt)],
       ['Cliente', customer?.name],
@@ -643,7 +643,7 @@ export default function CustomerTrip() {
         onClose={() => setChatOpen(false)}
         bookingId={booking.id}
         role="customer"
-        partnerName={driver?.name || 'Conductor MOVEGO'}
+        partnerName={driver?.name || 'Conductor Skber'}
       />
 
       <ConfirmModal

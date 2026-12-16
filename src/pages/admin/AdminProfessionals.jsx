@@ -151,8 +151,8 @@ export default function AdminProfessionals() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-directorio-profesional.csv', [
-      ['MOVEGO · Directorio profesional (DEMO)'],
+    downloadCSV('skber-directorio-profesional.csv', [
+      ['Skber · Directorio profesional (DEMO)'],
       [],
       ['ID', 'Nombre', 'Categoría', 'Especialidad', 'Email', 'Teléfono', 'Ciudad', 'Experiencia', 'Tarifa/h', 'Disponibilidad', 'Portfolio', 'Skills'],
       ...filtered.map((p) => [
@@ -226,7 +226,7 @@ export default function AdminProfessionals() {
     <div>
       <PageHeader
         title="Directorio profesional"
-        subtitle="Talento externo de la red MOVEGO: diseño, desarrollo, marketing, vídeo y contenido."
+        subtitle="Talento externo de la red Skber: diseño, desarrollo, marketing, vídeo y contenido."
         actions={
           <div className="flex flex-wrap gap-2">
             <Button variant="secondary" icon={Download} onClick={exportCsv}>Exportar</Button>

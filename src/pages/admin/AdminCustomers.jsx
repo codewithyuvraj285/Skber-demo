@@ -117,8 +117,8 @@ export default function AdminCustomers() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-clientes.csv', [
-      ['MOVEGO · Clientes (DEMO)'],
+    downloadCSV('skber-clientes.csv', [
+      ['Skber · Clientes (DEMO)'],
       [],
       ['ID', 'Nombre', 'Email', 'Teléfono', 'Ciudad', 'Estado', 'Alta', 'Viajes', 'Gasto', 'Valoración'],
       ...filtered.map((c) => [c.id, c.name, c.email, c.phone, c.city, c.status, formatDate(c.joined), c.trips, c.spend, c.rating]),
@@ -308,7 +308,7 @@ export default function AdminCustomers() {
           </Field>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Field label="Correo electrónico" required>
-              <Input value={form.email} onChange={(e) => { setForm({ ...form, email: e.target.value }); setError('') }} placeholder="maria@demo.movego" />
+              <Input value={form.email} onChange={(e) => { setForm({ ...form, email: e.target.value }); setError('') }} placeholder="maria@demo.skber" />
             </Field>
             <Field label="Teléfono">
               <Input value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} placeholder="+34 600 000 000" />

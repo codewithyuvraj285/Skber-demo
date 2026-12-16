@@ -155,8 +155,8 @@ export default function AdminSponsors() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-patrocinadores.csv', [
-      ['MOVEGO · Patrocinadores (DEMO)'],
+    downloadCSV('skber-patrocinadores.csv', [
+      ['Skber · Patrocinadores (DEMO)'],
       [],
       ['ID', 'Empresa', 'Contacto', 'Email', 'Nivel', 'Estado', 'Cuota mensual', 'Total pagado', 'Impresiones', 'Clics', 'Conversiones'],
       ...filtered.map((s) => [

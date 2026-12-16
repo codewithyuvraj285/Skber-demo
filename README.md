@@ -1,4 +1,4 @@
-# MOVEGO · Demo integral de movilidad urbana
+# Skber · Demo integral de movilidad urbana
 
 Demo interactiva y **100 % frontend** de una plataforma de movilidad tipo Uber, con tres experiencias conectadas sobre los mismos datos simulados:
 
@@ -29,9 +29,9 @@ La app no exige iniciar sesión. Puedes entrar directamente con el selector de r
 
 | Rol | Correo | Contraseña |
 | --- | --- | --- |
-| Cliente | `lucia.fernandez@demo.movego` | `movego2026` |
-| Conductor | `carlos.mendoza@demo.movego` | `movego2026` |
-| Administrador | `admin@movego.demo` | `movego2026` |
+| Cliente | `lucia.fernandez@demo.skber` | `skber2026` |
+| Conductor | `carlos.mendoza@demo.skber` | `skber2026` |
+| Administrador | `admin@skber.demo` | `skber2026` |
 
 En la pantalla de acceso también hay botones de **entrada demo con un clic** para cada rol.
 
@@ -114,7 +114,7 @@ src/
 
 ### Estado y persistencia
 
-- Estado global en React Context, persistido en `localStorage` con la clave `movego.demo.state.v3`.
+- Estado global en React Context, persistido en `localStorage` con la clave `skber.demo.state.v3`.
 - La simulación avanza cada ~1,2 s: `searching → accepted → arriving → arrived → in_progress → completed`.
 - Al completar un viaje se generan transacción, grabación simulada, cobro en efectivo (si aplica) y notificaciones.
 - **Ajustes → Restablecer datos de la demo** recupera el dataset inicial. También puedes descargar una copia JSON.

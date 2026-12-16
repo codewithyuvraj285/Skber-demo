@@ -91,7 +91,7 @@ export default function DriverLayout() {
       </main>
 
       <footer className="mx-auto hidden max-w-[1200px] items-center justify-between gap-4 px-6 pb-8 text-[10.5px] text-ink-400 lg:flex">
-        <p>© 2026 MOVEGO · App del conductor (demo). GPS, cámara y pagos simulados.</p>
+        <p>© 2026 Skber · App del conductor (demo). GPS, cámara y pagos simulados.</p>
         <span className="inline-flex items-center gap-1"><Circle className="h-2 w-2 fill-emerald-500 text-emerald-500" /> Datos guardados en este navegador</span>
       </footer>
 

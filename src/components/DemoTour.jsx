@@ -18,7 +18,7 @@ import { Button } from './ui'
 const STEPS = [
   {
     title: 'Tres experiencias, un solo producto',
-    text: 'MOVEGO conecta clientes, conductores y operaciones. Desde cualquier pantalla puedes cambiar de interfaz con el selector “Ver como”.',
+    text: 'Skber conecta clientes, conductores y operaciones. Desde cualquier pantalla puedes cambiar de interfaz con el selector “Ver como”.',
     icon: Sparkles,
     color: 'from-brand-600 to-blue-400',
     route: '/admin',

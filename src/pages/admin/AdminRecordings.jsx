@@ -101,8 +101,8 @@ export default function AdminRecordings() {
   const totalDuration = recordings.reduce((s, r) => s + (r.durationSec || 0), 0)
 
   const exportCsv = () => {
-    downloadCSV('movego-grabaciones.csv', [
-      ['MOVEGO · Grabaciones simuladas (DEMO)'],
+    downloadCSV('skber-grabaciones.csv', [
+      ['Skber · Grabaciones simuladas (DEMO)'],
       ['No contienen vídeo real.'],
       [],
       ['ID', 'Reserva', 'Conductor', 'Matrícula', 'Inicio', 'Duración', 'Tamaño (MB)', 'Estado', 'Incidente', 'Retención', 'Nota'],

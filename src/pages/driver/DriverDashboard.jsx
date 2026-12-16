@@ -267,7 +267,7 @@ export default function DriverDashboard() {
                     <div className="flex items-center gap-2.5">
                       <Avatar name={requestCustomer?.name || 'Cliente'} size={38} />
                       <div>
-                        <p className="text-[13px] font-bold text-ink-900">{requestCustomer?.name || 'Cliente MOVEGO'}</p>
+                        <p className="text-[13px] font-bold text-ink-900">{requestCustomer?.name || 'Cliente Skber'}</p>
                         <p className="flex items-center gap-1 text-[10px] text-ink-400">
                           <Star className="h-2.5 w-2.5 fill-amber-400 text-amber-400" /> {requestCustomer?.rating || '—'} · {categoryById(request.category).name}
                         </p>
@@ -330,7 +330,7 @@ export default function DriverDashboard() {
               <div className="mt-3 flex items-center gap-3 rounded-xl border border-ink-100 bg-ink-50/50 p-3">
                 <Avatar name={activeCustomer?.name || 'Cliente'} size={38} />
                 <div className="min-w-0 flex-1">
-                  <p className="text-[12.5px] font-bold text-ink-900">{activeCustomer?.name || 'Cliente MOVEGO'}</p>
+                  <p className="text-[12.5px] font-bold text-ink-900">{activeCustomer?.name || 'Cliente Skber'}</p>
                   <p className="text-[10px] text-ink-400">Pago: {paymentMethodLabel(active.paymentMethod)} · {money(active.fare)}</p>
                 </div>
                 <Button variant="secondary" size="sm" icon={MessageSquare} onClick={() => setChatOpen(true)}>Chat</Button>

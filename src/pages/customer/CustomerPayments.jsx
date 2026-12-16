@@ -115,8 +115,8 @@ export default function CustomerPayments() {
 
   const downloadInvoice = (t) => {
     const b = bookings.find((x) => x.id === t.bookingId)
-    downloadCSV(`movego-factura-${t.id}.csv`, [
-      ['MOVEGO · Factura simplificada (DEMO)'],
+    downloadCSV(`skber-factura-${t.id}.csv`, [
+      ['Skber · Factura simplificada (DEMO)'],
       ['Número', t.id],
       ['Fecha', formatDateTime(t.createdAt)],
       ['Cliente', customer?.name],
@@ -237,7 +237,7 @@ export default function CustomerPayments() {
                 <div className="absolute -bottom-16 right-10 h-32 w-32 rounded-full bg-white/[0.04]" />
                 <div className="flex items-start justify-between">
                   <div>
-                    <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-white/40">MOVEGO · tarjeta demo</p>
+                    <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-white/40">Skber · tarjeta demo</p>
                     <p className="mt-6 font-mono text-[17px] tracking-[0.14em]">•••• •••• •••• {customer?.card || '4242'}</p>
                   </div>
                   <CreditCard className="h-7 w-7 text-white/50" />
@@ -264,7 +264,7 @@ export default function CustomerPayments() {
               <div className="mt-4 space-y-2">
                 {[
                   { icon: Banknote, title: 'Efectivo', desc: 'Pago directo al conductor al finalizar', badge: 'Disponible' },
-                  { icon: Wallet, title: 'Monedero MOVEGO', desc: 'Saldo de demostración: 48,50 €', badge: '48,50 €' },
+                  { icon: Wallet, title: 'Monedero Skber', desc: 'Saldo de demostración: 48,50 €', badge: '48,50 €' },
                 ].map((m) => (
                   <div key={m.title} className="flex items-center gap-3 rounded-xl border border-ink-200 p-3">
                     <span className="grid h-9 w-9 place-items-center rounded-lg bg-ink-100 text-ink-500"><m.icon className="h-4 w-4" /></span>
@@ -426,7 +426,7 @@ export default function CustomerPayments() {
               ))}
             </div>
             <InfoBanner tone="slate">
-              Este movimiento pertenece a la contabilidad simulada de MOVEGO. No corresponde a un cargo bancario real.
+              Este movimiento pertenece a la contabilidad simulada de Skber. No corresponde a un cargo bancario real.
             </InfoBanner>
           </div>
         )}

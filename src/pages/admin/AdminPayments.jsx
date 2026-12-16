@@ -140,8 +140,8 @@ export default function AdminPayments() {
   ]
 
   const exportCsv = () => {
-    downloadCSV('movego-pagos.csv', [
-      ['MOVEGO · Pagos y transacciones (DEMO)'],
+    downloadCSV('skber-pagos.csv', [
+      ['Skber · Pagos y transacciones (DEMO)'],
       ['Generado', formatDateTime(new Date().toISOString())],
       [],
       ['ID', 'Fecha', 'Reserva', 'Cliente', 'Conductor', 'Método', 'Importe', 'Comisión', 'Estado', 'Nota'],
@@ -383,7 +383,7 @@ export default function AdminPayments() {
             <Select value={payoutForm.method} onChange={(e) => setPayoutForm({ ...payoutForm, method: e.target.value })}>
               <option>Transferencia SEPA</option>
               <option>Bizum</option>
-              <option>Monedero MOVEGO</option>
+              <option>Monedero Skber</option>
             </Select>
           </Field>
           <Field label="Nota">

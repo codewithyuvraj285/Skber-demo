@@ -237,7 +237,7 @@ export const priceBreakdown = (categoryId, distanceKm, durationMin) => {
 export const paymentMethodLabel = (method, locale = 'es') => {
   const map = {
     card: { es: 'Tarjeta •••• 4242', en: 'Card •••• 4242' },
-    wallet: { es: 'Monedero MOVEGO', en: 'MOVEGO Wallet' },
+    wallet: { es: 'Monedero Skber', en: 'Skber Wallet' },
     cash: { es: 'Efectivo', en: 'Cash' },
     bizum: { es: 'Bizum', en: 'Bizum' },
   }

@@ -135,8 +135,8 @@ export default function AdminInsurance() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-seguros.csv', [
-      ['MOVEGO · Seguros de flota (DEMO)'],
+    downloadCSV('skber-seguros.csv', [
+      ['Skber · Seguros de flota (DEMO)'],
       ['Documento sin validez legal.'],
       [],
       ['ID', 'Vehículo', 'Matrícula', 'Conductor', 'Aseguradora', 'Póliza', 'Desde', 'Hasta', 'Cobertura', 'Prima', 'Estado'],

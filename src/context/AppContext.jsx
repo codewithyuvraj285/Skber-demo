@@ -9,7 +9,7 @@ import {
   categoryById,
 } from '../lib/utils'
 
-const STORAGE_KEY = 'movego.demo.state.v3'
+const STORAGE_KEY = 'skber.demo.state.v3'
 const AppContext = createContext(null)
 
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n))

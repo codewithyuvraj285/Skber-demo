@@ -169,7 +169,7 @@ export default function DriverSupport() {
             <div className="space-y-3 p-5">
               {[
                 { icon: Headphones, title: 'Soporte operativo', value: settings.supportPhone, action: 'Llamar', onClick: () => toast('Llamada simulada al equipo de operaciones.', 'info') },
-                { icon: MessageSquare, title: 'Correo de conductores', value: 'conductores@movego.demo', action: 'Copiar', onClick: () => { navigator.clipboard?.writeText('conductores@movego.demo'); toast('Correo copiado (demo).', 'info') } },
+                { icon: MessageSquare, title: 'Correo de conductores', value: 'conductores@skber.demo', action: 'Copiar', onClick: () => { navigator.clipboard?.writeText('conductores@skber.demo'); toast('Correo copiado (demo).', 'info') } },
                 { icon: ShieldCheck, title: 'Seguridad y emergencias', value: 'Protocolo simulado', action: 'Ver', onClick: () => toast('Protocolo de seguridad de demostración. No contacta con emergencias reales.', 'info') },
               ].map((c) => (
                 <div key={c.title} className="flex items-center gap-3 rounded-xl border border-ink-200 p-3.5">

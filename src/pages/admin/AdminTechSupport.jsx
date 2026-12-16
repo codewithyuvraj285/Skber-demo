@@ -111,8 +111,8 @@ export default function AdminTechSupport() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-soporte-tecnico.csv', [
-      ['MOVEGO · Soporte técnico (DEMO)'],
+    downloadCSV('skber-soporte-tecnico.csv', [
+      ['Skber · Soporte técnico (DEMO)'],
       [],
       ['ID', 'Título', 'Categoría', 'Prioridad', 'Estado', 'Reportado por', 'Dispositivo', 'Técnico', 'Creado', 'Notas'],
       ...filtered.map((t) => [

@@ -104,8 +104,8 @@ export default function AdminTrips() {
   )
 
   const exportCsv = () => {
-    downloadCSV('movego-viajes.csv', [
-      ['MOVEGO · Viajes (DEMO)'],
+    downloadCSV('skber-viajes.csv', [
+      ['Skber · Viajes (DEMO)'],
       [],
       ['ID', 'Fecha', 'Cliente', 'Conductor', 'Origen', 'Destino', 'Distancia', 'Duración', 'Tarifa', 'Comisión', 'Estado', 'Valoración'],
       ...filtered.map((b) => [
@@ -129,8 +129,8 @@ export default function AdminTrips() {
   }
 
   const exportReceipt = (b) => {
-    downloadCSV(`movego-recibo-${b.id}.csv`, [
-      ['MOVEGO · Recibo de viaje (DEMO)'],
+    downloadCSV(`skber-recibo-${b.id}.csv`, [
+      ['Skber · Recibo de viaje (DEMO)'],
       ['Documento sin validez fiscal.'],
       [],
       ['Viaje', b.id],
@@ -158,7 +158,7 @@ export default function AdminTrips() {
       render: (b) => (
         <div>
           <p className="font-bold text-ink-900">{b.id}</p>
-          <p className="text-[10px] text-ink-400">{formatDate(b.createdAt)} · {categoryById(b.category).name.replace('MOVEGO ', '')}</p>
+          <p className="text-[10px] text-ink-400">{formatDate(b.createdAt)} · {categoryById(b.category).name.replace('Skber ', '')}</p>
         </div>
       ),
     },

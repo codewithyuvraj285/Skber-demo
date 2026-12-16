@@ -99,7 +99,7 @@ export default function AdminDashboard() {
     const counts = {}
     bookings.forEach((b) => { counts[b.category] = (counts[b.category] || 0) + 1 })
     return Object.entries(counts)
-      .map(([id, value]) => ({ name: categoryById(id).name.replace('MOVEGO ', ''), value, color: PIN_COLORS[id] || '#64748b' }))
+      .map(([id, value]) => ({ name: categoryById(id).name.replace('Skber ', ''), value, color: PIN_COLORS[id] || '#64748b' }))
       .sort((a, b) => b.value - a.value)
   }, [bookings])
 
@@ -134,8 +134,8 @@ export default function AdminDashboard() {
     .slice(0, 6)
 
   const exportReport = () => {
-    downloadCSV('movego-panel-general.csv', [
-      ['MOVEGO · Panel general (DEMO)'],
+    downloadCSV('skber-panel-general.csv', [
+      ['Skber · Panel general (DEMO)'],
       ['Generado', formatDateTime(new Date().toISOString())],
       [],
       ['Métrica', 'Valor'],

@@ -128,8 +128,8 @@ export default function DriverEarnings() {
   }
 
   const exportEarnings = () => {
-    downloadCSV('movego-conductor-ganancias.csv', [
-      ['MOVEGO · Ganancias del conductor (DEMO)'],
+    downloadCSV('skber-conductor-ganancias.csv', [
+      ['Skber · Ganancias del conductor (DEMO)'],
       ['Conductor', driver?.name],
       ['Saldo disponible', available.toFixed(2)],
       [],
@@ -346,7 +346,7 @@ export default function DriverEarnings() {
             <Select value={payoutMethod} onChange={(e) => setPayoutMethod(e.target.value)}>
               <option>Transferencia SEPA</option>
               <option>Bizum</option>
-              <option>Monedero MOVEGO</option>
+              <option>Monedero Skber</option>
             </Select>
           </Field>
           <InfoBanner tone="slate">
@@ -386,7 +386,7 @@ export default function DriverEarnings() {
                 </div>
               ))}
             </div>
-            <InfoBanner tone="slate">Transacción simulada de la contabilidad de MOVEGO.</InfoBanner>
+            <InfoBanner tone="slate">Transacción simulada de la contabilidad de Skber.</InfoBanner>
           </div>
         )}
       </Drawer>

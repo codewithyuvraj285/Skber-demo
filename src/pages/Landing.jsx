@@ -92,7 +92,7 @@ export default function Landing() {
 
       <header className="sticky top-0 z-50 border-b border-ink-100 bg-white/90 backdrop-blur-xl">
         <div className="mx-auto flex h-[72px] max-w-7xl items-center gap-6 px-4 sm:px-6 lg:px-8">
-          <Link to="/" aria-label="MOVEGO inicio"><Brand size={34} /></Link>
+          <Link to="/" aria-label="Skber inicio"><Brand size={34} /></Link>
           <nav className="ml-4 hidden items-center gap-1 lg:flex">
             {[
               { label: 'Producto', href: '#producto' },
@@ -238,7 +238,7 @@ export default function Landing() {
                     <div className="flex items-center gap-2.5">
                       <span className="grid h-9 w-9 place-items-center rounded-xl bg-navy-950 text-white"><Car className="h-4 w-4" /></span>
                       <div>
-                        <p className="text-[11.5px] font-bold text-ink-900">Carlos M. · MOVEGO Comfort</p>
+                        <p className="text-[11.5px] font-bold text-ink-900">Carlos M. · Skber Comfort</p>
                         <p className="text-[10px] text-ink-400">Toyota Prius · 4821 KZT · 4,92 ★</p>
                       </div>
                     </div>
@@ -481,7 +481,7 @@ export default function Landing() {
             <Sparkles className="h-3 w-3 text-brand-300" /> Demostración para cliente
           </span>
           <h2 className="mx-auto mt-4 max-w-2xl text-[32px] font-extrabold leading-tight tracking-[-0.04em] sm:text-[44px]">
-            Explora MOVEGO como si ya fuera tu plataforma.
+            Explora Skber como si ya fuera tu plataforma.
           </h2>
           <p className="mx-auto mt-3 max-w-lg text-[13.5px] leading-relaxed text-white/55">
             Cambia entre cliente, conductor y administrador. Reserva un viaje, sigue la ruta simulada y observa cómo se actualizan pagos, comisiones e informes.

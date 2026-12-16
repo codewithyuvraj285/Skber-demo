@@ -79,8 +79,8 @@ export default function AdminRoles() {
   const fullAccess = roles.filter((r) => Object.values(r.permissions).every(Boolean)).length
 
   const exportCsv = () => {
-    downloadCSV('movego-roles-permisos.csv', [
-      ['MOVEGO · Roles y permisos (DEMO)'],
+    downloadCSV('skber-roles-permisos.csv', [
+      ['Skber · Roles y permisos (DEMO)'],
       [],
       ['Rol', 'Descripción', 'Miembros', ...PERMISSIONS.map((p) => p.label)],
       ...roles.map((r) => [

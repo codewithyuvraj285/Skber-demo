@@ -123,7 +123,7 @@ export default function AdminSettings() {
       const url = URL.createObjectURL(blob)
       const anchor = document.createElement('a')
       anchor.href = url
-      anchor.download = `movego-backup-${new Date().toISOString().slice(0, 10)}.json`
+      anchor.download = `skber-backup-${new Date().toISOString().slice(0, 10)}.json`
       anchor.click()
       URL.revokeObjectURL(url)
       toast('Copia de seguridad descargada.', 'success', 'Backup')
@@ -162,7 +162,7 @@ export default function AdminSettings() {
             </div>
             <div className="mt-4 grid gap-3.5 sm:grid-cols-2">
               <Field label="Nombre de la marca" required>
-                <Input value={draft.brandName} onChange={(e) => set('brandName', e.target.value)} placeholder="MOVEGO" maxLength={24} />
+                <Input value={draft.brandName} onChange={(e) => set('brandName', e.target.value)} placeholder="Skber" maxLength={24} />
               </Field>
               <Field label="Ciudad principal">
                 <Input value={draft.city} onChange={(e) => set('city', e.target.value)} placeholder="Madrid" />
@@ -171,7 +171,7 @@ export default function AdminSettings() {
                 <Input value={draft.tagline} onChange={(e) => set('tagline', e.target.value)} placeholder="Movilidad que se mueve contigo" maxLength={80} />
               </Field>
               <Field label="Correo de soporte" required>
-                <Input value={draft.supportEmail} onChange={(e) => set('supportEmail', e.target.value)} placeholder="soporte@movego.demo" />
+                <Input value={draft.supportEmail} onChange={(e) => set('supportEmail', e.target.value)} placeholder="soporte@skber.demo" />
               </Field>
               <Field label="Teléfono de soporte">
                 <Input value={draft.supportPhone} onChange={(e) => set('supportPhone', e.target.value)} placeholder="+34 910 000 000" />
@@ -270,7 +270,7 @@ export default function AdminSettings() {
               <div className="mt-3 flex items-center gap-2.5">
                 <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/10"><Sparkles className="h-5 w-5 text-sky-300" /></span>
                 <div>
-                  <p className="text-[20px] font-extrabold tracking-[-0.04em]">{draft.brandName || 'MOVEGO'}</p>
+                  <p className="text-[20px] font-extrabold tracking-[-0.04em]">{draft.brandName || 'Skber'}</p>
                   <p className="text-[10px] text-white/50">{draft.tagline || 'Movilidad que se mueve contigo'}</p>
                 </div>
               </div>
@@ -278,7 +278,7 @@ export default function AdminSettings() {
                 <div className="rounded-lg bg-white/5 p-2"><p className="text-white/40">Ciudad</p><p className="font-semibold">{draft.city || 'Madrid'}</p></div>
                 <div className="rounded-lg bg-white/5 p-2"><p className="text-white/40">Comisión</p><p className="font-semibold">{Number(draft.commissionRate) || 0} %</p></div>
               </div>
-              <p className="mt-3 flex items-center gap-1 text-[9.5px] text-white/40"><Mail className="h-3 w-3" /> {draft.supportEmail || 'soporte@movego.demo'}</p>
+              <p className="mt-3 flex items-center gap-1 text-[9.5px] text-white/40"><Mail className="h-3 w-3" /> {draft.supportEmail || 'soporte@skber.demo'}</p>
             </div>
             <div className="p-4">
               <div className="flex items-center justify-between">

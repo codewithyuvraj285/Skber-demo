@@ -1,13 +1,13 @@
 // Central branding configuration. Change these values (or the name in
 // Administración → Ajustes) to re-brand the demo.
 export const BRAND = {
-  name: 'MOVEGO',
+  name: 'Skber',
   tagline: 'Movilidad que se mueve contigo',
   city: 'Madrid',
   country: 'España',
-  supportEmail: 'soporte@movego.demo',
+  supportEmail: 'soporte@skber.demo',
   phone: '+34 910 000 000',
-  website: 'movego.demo',
+  website: 'skber.demo',
   defaultCurrency: 'EUR',
   commissionRate: 20,
 }
@@ -15,7 +15,7 @@ export const BRAND = {
 export const VEHICLE_CATEGORIES = [
   {
     id: 'lite',
-    name: 'MOVEGO Lite',
+    name: 'Skber Lite',
     description: 'La opción más económica para el día a día',
     seats: 4,
     base: 2.4,
@@ -28,7 +28,7 @@ export const VEHICLE_CATEGORIES = [
   },
   {
     id: 'comfort',
-    name: 'MOVEGO Comfort',
+    name: 'Skber Comfort',
     description: 'Más espacio y confort, sin pagar de más',
     seats: 4,
     base: 3.4,
@@ -41,7 +41,7 @@ export const VEHICLE_CATEGORIES = [
   },
   {
     id: 'xl',
-    name: 'MOVEGO XL',
+    name: 'Skber XL',
     description: 'Hasta 6 pasajeros y equipaje adicional',
     seats: 6,
     base: 4.6,
@@ -54,7 +54,7 @@ export const VEHICLE_CATEGORIES = [
   },
   {
     id: 'premium',
-    name: 'MOVEGO Premium',
+    name: 'Skber Premium',
     description: 'Vehículos de gama alta y conductores élite',
     seats: 4,
     base: 7,
@@ -67,7 +67,7 @@ export const VEHICLE_CATEGORIES = [
   },
   {
     id: 'moto',
-    name: 'MOVEGO Moto',
+    name: 'Skber Moto',
     description: 'Llega antes esquivando el tráfico',
     seats: 1,
     base: 1.9,

@@ -96,8 +96,8 @@ export default function DriverTrips() {
   const customer = current ? customers.find((c) => c.id === current.customerId) : null
 
   const exportCsv = () => {
-    downloadCSV('movego-conductor-viajes.csv', [
-      ['MOVEGO · Viajes del conductor (DEMO)'],
+    downloadCSV('skber-conductor-viajes.csv', [
+      ['Skber · Viajes del conductor (DEMO)'],
       ['Conductor', driver?.name],
       ['Vehículo', `${vehicle?.make || ''} ${vehicle?.model || ''} · ${vehicle?.plate || ''}`],
       [],
@@ -127,7 +127,7 @@ export default function DriverTrips() {
       render: (b) => (
         <div>
           <p className="font-bold text-ink-900">{b.id}</p>
-          <p className="mt-0.5 text-[10.5px] text-ink-400">{formatDate(b.createdAt)} · {categoryById(b.category).name.replace('MOVEGO ', '')}</p>
+          <p className="mt-0.5 text-[10.5px] text-ink-400">{formatDate(b.createdAt)} · {categoryById(b.category).name.replace('Skber ', '')}</p>
         </div>
       ),
     },

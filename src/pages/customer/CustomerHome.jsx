@@ -445,7 +445,7 @@ export default function CustomerHome() {
               iconRight={ArrowRight}
               onClick={() => setConfirmOpen(true)}
             >
-              Continuar con {categoryById(category).name.replace('MOVEGO ', '')}
+              Continuar con {categoryById(category).name.replace('Skber ', '')}
               {selectedEstimate ? ` · ${money(selectedEstimate.fare)}` : ''}
             </Button>
             <p className="text-center text-[9.5px] leading-relaxed text-ink-400">
@@ -602,7 +602,7 @@ export default function CustomerHome() {
         onClose={() => setChatOpen(false)}
         bookingId={active?.id}
         role="customer"
-        partnerName={driver?.name || 'Conductor MOVEGO'}
+        partnerName={driver?.name || 'Conductor Skber'}
       />
     </div>
   )

@@ -74,7 +74,7 @@ function AuthVisual() {
         </div>
       </div>
       <div className="relative flex items-center justify-between text-[9.5px] text-white/25">
-        <span>© 2026 MOVEGO · Prototipo comercial</span>
+        <span>© 2026 Skber · Prototipo comercial</span>
         <span>OpenStreetMap · LocalStorage</span>
       </div>
     </div>
@@ -111,7 +111,7 @@ export default function Auth({ mode = 'login' }) {
   const useDemo = () => {
     setActiveRole(role)
     login(role, demo.email)
-    toast(`Sesión demo iniciada como ${demo.label}.`, 'success', 'Bienvenido a MOVEGO')
+    toast(`Sesión demo iniciada como ${demo.label}.`, 'success', 'Bienvenido a Skber')
     navigate(roleInfo.path)
   }
 
@@ -157,7 +157,7 @@ export default function Auth({ mode = 'login' }) {
     }
     if (role === 'customer') {
       registerCustomer({ name: form.name, email: form.email, phone: form.phone, city: form.city })
-      toast('Cuenta de cliente creada. ¡Bienvenido a MOVEGO!', 'success', 'Registro completado')
+      toast('Cuenta de cliente creada. ¡Bienvenido a Skber!', 'success', 'Registro completado')
       navigate('/cliente')
     } else {
       registerDriver({
@@ -351,7 +351,7 @@ export default function Auth({ mode = 'login' }) {
               )}
 
               <Button type="submit" className="w-full" size="lg" iconRight={ArrowRight}>
-                {isLogin ? 'Entrar en MOVEGO' : 'Crear cuenta demo'}
+                {isLogin ? 'Entrar en Skber' : 'Crear cuenta demo'}
               </Button>
             </form>
 
@@ -386,13 +386,13 @@ export default function Auth({ mode = 'login' }) {
                 ))}
               </div>
               <p className="mt-2.5 text-[9.5px] leading-relaxed text-ink-400">
-                Contraseña común de la demo: <span className="font-mono font-semibold text-ink-600">movego2026</span>. Nunca se envía fuera del navegador.
+                Contraseña común de la demo: <span className="font-mono font-semibold text-ink-600">skber2026</span>. Nunca se envía fuera del navegador.
               </p>
             </div>
           </div>
         </div>
         <div className="px-5 pb-5 text-center text-[9.5px] text-ink-400 sm:px-8">
-          © 2026 MOVEGO · Prototipo comercial con datos ficticios. No es un servicio real.
+          © 2026 Skber · Prototipo comercial con datos ficticios. No es un servicio real.
         </div>
       </div>
     </div>

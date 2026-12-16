@@ -99,8 +99,8 @@ export default function CustomerTrips() {
   const receipt = (b) => {
     const driver = drivers.find((d) => d.id === b.driverId)
     const vehicle = vehicles.find((v) => v.id === b.vehicleId)
-    downloadCSV(`movego-recibo-${b.id}.csv`, [
-      ['MOVEGO · Recibo de viaje (DEMO)'],
+    downloadCSV(`skber-recibo-${b.id}.csv`, [
+      ['Skber · Recibo de viaje (DEMO)'],
       ['ID', b.id],
       ['Fecha', formatDateTime(b.completedAt || b.createdAt)],
       ['Cliente', customer?.name],

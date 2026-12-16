@@ -24,7 +24,7 @@ export function ChatThread({ bookingId, role = 'customer', partnerName, partnerS
     <div className="flex h-full min-h-0 flex-col">
       <div className="flex items-center gap-2.5 border-b border-ink-100 bg-white px-4 py-3">
         <div className="relative">
-          <Avatar name={partnerName || 'Conductor MOVEGO'} size={36} />
+          <Avatar name={partnerName || 'Conductor Skber'} size={36} />
           {partnerStatus && (
             <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full border-2 border-white bg-emerald-500" />
           )}

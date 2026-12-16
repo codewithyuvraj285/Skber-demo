@@ -95,7 +95,7 @@ export default function AdminSupport() {
 
   const send = () => {
     if (!reply.trim() || !current) return
-    replyTicket(current.id, 'agent', reply, current.agent === 'Sin asignar' ? 'Equipo MOVEGO' : current.agent)
+    replyTicket(current.id, 'agent', reply, current.agent === 'Sin asignar' ? 'Equipo Skber' : current.agent)
     setReply('')
     toast('Respuesta enviada al cliente (simulado).', 'success', 'Soporte')
   }
@@ -118,8 +118,8 @@ export default function AdminSupport() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-soporte.csv', [
-      ['MOVEGO · Tickets de soporte (DEMO)'],
+    downloadCSV('skber-soporte.csv', [
+      ['Skber · Tickets de soporte (DEMO)'],
       [],
       ['ID', 'Asunto', 'Cliente', 'Categoría', 'Prioridad', 'Estado', 'Agente', 'Creado', 'Actualizado', 'Mensajes'],
       ...filtered.map((t) => [

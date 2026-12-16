@@ -192,14 +192,14 @@ export default function AdminLayout() {
   const t = (key) => translate(settings.locale || 'es', key)
   const navigate = useNavigate()
   const location = useLocation()
-  const [collapsed, setCollapsed] = useState(() => localStorage.getItem('movego.sidebar') === 'collapsed')
+  const [collapsed, setCollapsed] = useState(() => localStorage.getItem('skber.sidebar') === 'collapsed')
   const [mobileOpen, setMobileOpen] = useState(false)
   const [mobileSearch, setMobileSearch] = useState(false)
   const searchRef = useRef(null)
 
   const toggleCollapsed = () => {
     setCollapsed((v) => {
-      localStorage.setItem('movego.sidebar', v ? 'expanded' : 'collapsed')
+      localStorage.setItem('skber.sidebar', v ? 'expanded' : 'collapsed')
       return !v
     })
   }

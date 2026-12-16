@@ -150,8 +150,8 @@ export default function AdminDrivers() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-conductores.csv', [
-      ['MOVEGO · Conductores (DEMO)'],
+    downloadCSV('skber-conductores.csv', [
+      ['Skber · Conductores (DEMO)'],
       [],
       ['ID', 'Nombre', 'Email', 'Teléfono', 'Ciudad', 'Estado', 'Verificación', 'Viajes', 'Valoración', 'Ganancias', 'Vehículo'],
       ...filtered.map((d) => {
@@ -425,7 +425,7 @@ export default function AdminDrivers() {
             <Input value={form.name} onChange={(e) => { setForm({ ...form, name: e.target.value }); setError('') }} placeholder="Ej. Carlos Mendoza" />
           </Field>
           <Field label="Correo electrónico" required>
-            <Input value={form.email} onChange={(e) => { setForm({ ...form, email: e.target.value }); setError('') }} placeholder="conductor@demo.movego" />
+            <Input value={form.email} onChange={(e) => { setForm({ ...form, email: e.target.value }); setError('') }} placeholder="conductor@demo.skber" />
           </Field>
           <Field label="Teléfono" required>
             <Input value={form.phone} onChange={(e) => { setForm({ ...form, phone: e.target.value }); setError('') }} placeholder="+34 600 000 000" />

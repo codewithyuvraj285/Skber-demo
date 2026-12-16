@@ -159,8 +159,8 @@ export default function AdminVehicles() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-vehiculos.csv', [
-      ['MOVEGO · Vehículos (DEMO)'],
+    downloadCSV('skber-vehiculos.csv', [
+      ['Skber · Vehículos (DEMO)'],
       [],
       ['ID', 'Matrícula', 'Marca', 'Modelo', 'Año', 'Categoría', 'Conductor', 'Estado', 'Km', 'Seguro', 'Vence seguro', 'Permiso VTC'],
       ...filtered.map((v) => [
@@ -198,7 +198,7 @@ export default function AdminVehicles() {
         </div>
       ),
     },
-    { key: 'category', label: 'Categoría', sortable: true, render: (v) => <Badge tone="slate">{categoryById(v.category).name.replace('MOVEGO ', '')}</Badge> },
+    { key: 'category', label: 'Categoría', sortable: true, render: (v) => <Badge tone="slate">{categoryById(v.category).name.replace('Skber ', '')}</Badge> },
     {
       key: 'driverId',
       label: 'Conductor',

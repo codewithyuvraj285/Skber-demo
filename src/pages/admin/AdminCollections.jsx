@@ -100,8 +100,8 @@ export default function AdminCollections() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-cobros.csv', [
-      ['MOVEGO · Cobros en efectivo (DEMO)'],
+    downloadCSV('skber-cobros.csv', [
+      ['Skber · Cobros en efectivo (DEMO)'],
       [],
       ['ID', 'Conductor', 'Reserva', 'Importe', 'Comisión', 'Estado', 'Vence', 'Nota'],
       ...filtered.map((c) => [

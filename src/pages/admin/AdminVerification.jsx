@@ -87,8 +87,8 @@ export default function AdminVerification() {
   }
 
   const exportCsv = () => {
-    downloadCSV('movego-verificaciones.csv', [
-      ['MOVEGO · Verificaciones (DEMO)'],
+    downloadCSV('skber-verificaciones.csv', [
+      ['Skber · Verificaciones (DEMO)'],
       [],
       ['ID', 'Tipo de sujeto', 'Sujeto', 'Nombre', 'Documento', 'Estado', 'Enviado', 'Revisado', 'Revisor'],
       ...filtered.map((r) => [
