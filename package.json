@@ -1,9 +1,9 @@
 {
-  "name": "movego-demo",
+  "name": "skber-demo",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "MOVEGO - Plataforma de movilidad urbana (demo interactiva)",
+  "description": "Skber - Plataforma de movilidad urbana (demo interactiva)",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
