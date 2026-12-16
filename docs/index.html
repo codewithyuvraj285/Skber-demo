@@ -15,5 +15,12 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // GitHub Pages safety net: if Pages is serving the repo root (source files)
+      // instead of /docs, send the visitor to the prebuilt app in ./docs/.
+      if (document.querySelector('script[src="/src/main.jsx"]') && /github\.io$/.test(location.hostname)) {
+        location.replace(location.pathname.replace(/\/?$/, '/') + 'docs/' + location.hash)
+      }
+    </script>
   </body>
 </html>
