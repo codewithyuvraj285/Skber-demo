@@ -18,9 +18,16 @@ export const PLACES = [
   { id: 'lasventas', name: 'Plaza de Las Ventas', address: 'Calle de Alcalá, 237, Salamanca', lat: 40.4321, lng: -3.6630, zone: 'Salamanca' },
   { id: 'cibeles', name: 'Plaza de Cibeles', address: 'Plaza de Cibeles, Centro', lat: 40.4194, lng: -3.6930, zone: 'Centro' },
 ]
+
 export const placeById = (id) => PLACES.find((p) => p.id === id)
+
 export const searchPlaces = (query) => {
   const q = query.trim().toLowerCase()
   if (!q) return PLACES.slice(0, 6)
-  return PLACES.filter((p) => p.name.toLowerCase().includes(q) || p.address.toLowerCase().includes(q) || p.zone.toLowerCase().includes(q))
+  return PLACES.filter(
+    (p) =>
+      p.name.toLowerCase().includes(q) ||
+      p.address.toLowerCase().includes(q) ||
+      p.zone.toLowerCase().includes(q),
+  )
 }
